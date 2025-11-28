@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+users.db
+data
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.bat
+README.md
